@@ -3,7 +3,7 @@
 FooCart is widget written with TypeScript that display Cart for Products on any HTML page.
 
 The strong sides of widget is:
-* It do not require any backend language, only Google Spreadsheets to save the order
+* It do not require any backend language, only Google Spreadsheets to save the order and email notification
 * It very easy to start using it - just put few lines of HTML code
 * It have open source code - so you can take it and extend or ask for changes
 
