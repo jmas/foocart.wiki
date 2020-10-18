@@ -33,7 +33,7 @@ where:
 |---------------------|---------------|---------------------------------------------------------|
 | id                  | `foocart`       | Required. ID of element that contain FooCart widget.    |
 | data-complete-url   | -             | Required. URL of Google Spreadsheet Items Table Script. |
-| data-lang           | `en`            | Optional. Language of Cart. Available: en, ua, ru.      |
+| data-lang           | `en`            | Optional. Language of Cart. Available: `en`, `ua`, `ru`.      |
 | data-price-template | `${price}`      | Optional. Price template for all prices in cart.        |
 
 ## Add to Cart Button
