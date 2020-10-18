@@ -7,19 +7,22 @@ The strong sides of widget is:
 * It very easy to start using it - just put few lines of HTML code
 * It have open source code - so you can take it and extend or ask for changes
 
-See how start using it:
--
+## How start using it?
 
-## Embed FooCart
+1. Copy [Google FooCart Table](https://docs.google.com/spreadsheets/d/1UVQQTNUIaUxZyBc1gjBgqGaf9EuU5Onorn3wqybeFz4/edit)
+2. Publish Script: open menu **Instruments > Script editor > Publish > Deploy as web app** and copy App URL
+3. See next section 'Embed FooCart to web page'
 
-For embed widget to any website page please add following code:
+## Embed FooCart to web page
+
+For embed widget to any website page please add following code where you need replace APP_URL with App URL from previous section:
 
 ```html
 <div
     id="foocart"
     data-price-template="${price}"
     data-lang="en"
-    data-complete-url="https://script.google.com/macros/s/AKfycbzRBXCS3lAL4-Y--VRXDq5-x_1ntkRhT0F3NHujOG_hMJI6R5s/exec"
+    data-complete-url="APP_URL"
 ></div>
 <script src="https://unpkg.com/foocart/dist/index.js" defer crossorigin="anonymous"></script>
 ```
