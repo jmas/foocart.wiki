@@ -1,3 +1,44 @@
+## Embed FooCart
+
+For embed widget to any website page please add following code:
+
+```html
+<div
+    id="foocart"
+    data-price-template="${price}"
+    data-lang="en"
+    data-complete-url="https://script.google.com/macros/s/AKfycbzRBXCS3lAL4-Y--VRXDq5-x_1ntkRhT0F3NHujOG_hMJI6R5s/exec"
+></div>
+<script src="https://unpkg.com/foocart/dist/index.js" defer crossorigin="anonymous"></script>
+```
+
+where:
+
+| Attribute           | Default value | Meaning                                                 |
+|---------------------|---------------|---------------------------------------------------------|
+| id                  | foocart       | Required. ID of element that contain FooCart widget.    |
+| data-complete-url   | -             | Required. URL of Google Spreadsheet Items Table Script. |
+| data-lang           | en            | Optional. Language of Cart. Available: en, ua, ru.      |
+| data-price-template | ${price}      | Optional. Price template for all prices in cart.        |
+
+## Add to Cart Button
+
+Then you ready to add Add to Cart Button. For this please add following code:
+
+```html
+<a
+    href="/apple-iphone-12-pro.html"
+    data-foocart-price="1099"
+    data-foocart-url="https://foocart.project//apple-iphone-12-pro.html"
+    data-foocart-name="Apple iPhone 12 Pro"
+    data-foocart-image="https://i.citrus.ua/imgcache/size_500/uploads/shop/8/d/8d515e4a0b98bb5c151a628aada312a2.jpg"
+>Apple iPhone 12 Pro</a>
+```
+
+where:
+
+
+
 ## FooCart Callback
 
 For get access to FooCart API please use FooCart Callback that could be defined as:
