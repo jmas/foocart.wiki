@@ -1,1 +1,1 @@
-Welcome to the foocart wiki!
+[Documentation](https://github.com/jmas/foocart/wiki/Documentation)
