@@ -31,10 +31,10 @@ where:
 
 | Attribute           | Default value | Meaning                                                 |
 |---------------------|---------------|---------------------------------------------------------|
-| id                  | foocart       | Required. ID of element that contain FooCart widget.    |
+| id                  | `foocart`       | Required. ID of element that contain FooCart widget.    |
 | data-complete-url   | -             | Required. URL of Google Spreadsheet Items Table Script. |
-| data-lang           | en            | Optional. Language of Cart. Available: en, ua, ru.      |
-| data-price-template | ${price}      | Optional. Price template for all prices in cart.        |
+| data-lang           | `en`            | Optional. Language of Cart. Available: en, ua, ru.      |
+| data-price-template | `${price}`      | Optional. Price template for all prices in cart.        |
 
 ## Add to Cart Button
 
@@ -57,7 +57,7 @@ where:
 | data-foocart-url   | -                    | URL of item is the page where item description located.               |
 | data-foocart-name  | innerText of element | Name of item.                                                         |
 | data-foocart-id    | hash of URL and Name | ID of item is specific number or string that could identify the item. |
-| data-foocart-price | 0                    | Price of item.                                                        |
+| data-foocart-price | `0`                    | Price of item.                                                        |
 | data-foocart-image | -                    | URL of item image that will be displayed in the cart.                 |
 
 ## FooCart Callback
