@@ -37,7 +37,13 @@ Then you ready to add Add to Cart Button. For this please add following code:
 
 where:
 
-
+| Attribute          | Default value        | Meaning                                                               |
+|--------------------|----------------------|-----------------------------------------------------------------------|
+| data-foocart-url   | -                    | URL of item is the page where item description located.               |
+| data-foocart-name  | innerText of element | Name of item.                                                         |
+| data-foocart-id    | hash of URL and Name | ID of item is specific number or string that could identify the item. |
+| data-foocart-price | 0                    | Price of item.                                                        |
+| data-foocart-image | -                    | URL of item image that will be displayed in the cart.                 |
 
 ## FooCart Callback
 
