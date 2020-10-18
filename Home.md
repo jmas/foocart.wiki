@@ -1,1 +1,1 @@
-[Documentation](https://github.com/jmas/foocart/wiki/Documentation)
+[Documentation](https://github.com/jmas/foocart)
