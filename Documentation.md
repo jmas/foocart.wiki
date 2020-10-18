@@ -7,7 +7,7 @@ The strong sides of widget is:
 * It very easy to start using it - just put few lines of HTML code
 * It have open source code - so you can take it and extend or ask for changes
 
-## How start using it?
+## How start using FooCart?
 
 1. Copy [Google FooCart Table](https://docs.google.com/spreadsheets/d/1UVQQTNUIaUxZyBc1gjBgqGaf9EuU5Onorn3wqybeFz4/edit)
 2. Publish Script: open menu **Instruments > Script editor > Publish > Deploy as web app** and copy App URL
